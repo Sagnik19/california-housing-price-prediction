@@ -52,7 +52,6 @@ california_housing_prices/
 ├── models/
 │   ├── checkpoints/
 │   └── trained/
-│       └── random_forest_model.pkl
 │
 ├── notebooks/
 │   ├── 01_data_exploration.ipynb
@@ -102,7 +101,7 @@ Performed:
 
 ## Model Performance
 
-### Best Model: Random Forest
+### Best Model: Random Forest Regressor
 
 | Metric   | Score  |
 | -------- | ------ |
@@ -135,7 +134,7 @@ http://localhost:8501
 Clone the repository:
 
 ```bash
-git clone <repository-url>
+git clone https://github.com/Sagnik19/california-housing-price-prediction.git
 ```
 
 Create virtual environment:
@@ -183,4 +182,4 @@ pip install -r requirements.txt
 
 ## Author
 
-Data Science & MLOps Portfolio Project
+Sagnik19
