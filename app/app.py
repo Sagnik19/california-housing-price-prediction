@@ -3,14 +3,15 @@ import pandas as pd
 import joblib
 
 # Load model
-model = joblib.load("../models/trained/random_forest_model.pkl")
+from pathlib import Path
+import joblib
 
-# Page Config
-st.set_page_config(
-    page_title="California Housing Price Prediction",
-    page_icon="🏠",
-    layout="centered"
-)
+BASE_DIR = Path(r"E:\Project\california_housing_prices")
+MODEL_PATH = BASE_DIR / "models" / "trained" / "random_forest_model.pkl"
+
+model = joblib.load(MODEL_PATH)
+
+print(type(model))
 
 # Title
 st.title("🏠 California Housing Price Prediction")
